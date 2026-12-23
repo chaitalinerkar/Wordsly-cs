@@ -6,6 +6,7 @@ A fun play learning with computer science wordly concepts developed as the part 
 #Team Members
 Chaitali
 Sanjusha
+Sakshi
 
 #Tools and Technologies
 -Python(Flask),HTML/CSS,posgresql
